@@ -1,6 +1,6 @@
-ParteekB1  
-JaxYo 
-j-brentt 
-Christo-C 
-ehambrook 
-Priyansha70
+- ParteekB1  
+- JaxYo 
+- j-brentt 
+- Christo-C 
+- ehambrook 
+- Priyansha70
