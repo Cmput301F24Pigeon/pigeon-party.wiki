@@ -2,4 +2,4 @@ Welcome to the pigeon-party wiki!
 
 ## Quick Links
 - [Sprint Meetings](./Sprint-Meetings)
-- [Team Members](./Team Members)
+- [Team Members](./TeamMembers)
