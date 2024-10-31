@@ -2,7 +2,7 @@
 ## Week of October 16th
 
 ### Sprint Overview
-- **Sprint Goal**: Briefly describe the objectives for this sprint.
+- **Sprint Goal**: Beginning project, assigning first tasks.
 - **Duration**: October 16th to October 23rd
 
 ### Participants
