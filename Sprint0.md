@@ -1,4 +1,4 @@
-## Week of October 9th - October 23rd
+## Week of October 9th - October 16th
 
 ### Sprint Overview
 - **Sprint Goal**: Finalize tasks for Project Part 2.
