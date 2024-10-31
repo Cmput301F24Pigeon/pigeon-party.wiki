@@ -6,9 +6,9 @@
 - **Duration**: October 16th to October 23rd
 
 ### Agenda
-  - Finalize main UI
-  - Create Firebase and integrate
-  - Begin working on user stories
+- Finalize main UI
+- Create Firebase and integrate
+- Begin working on user stories
 
 ### Action Items
 - **Issues:** #14, #16, #45  - Assigned to Jax - October 23rd
