@@ -2,7 +2,7 @@
 ## Week of October 30th - November 6th
 
 ### Sprint Overview
-- **Sprint Goal**: Continue working on user stories, go over current issues
+- **Sprint Goal**: Continue working on user stories, go over progress and current issues
 - **Duration**: October 30th to November 6th
 
 ### Agenda
@@ -13,7 +13,7 @@
 
 ### Action Items
 - **Add Unit Tests**, complete JavaDocs
-- **Issues:** Notifications **Tasks:**  - Assigned to Jax - November 6th
+- **Issues:** #41 #42 #43   - Assigned to Jax - November 6th
 - **Issues:**   - Assigned to Parteek - November 6th
 - **Issues:** # **Tasks:**  - Assigned to Emma - November 6th
 - **Issues:**  - Assigned to Chris - November 6th
