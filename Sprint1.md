@@ -1,5 +1,5 @@
 
-## Week of October 16th
+## Week of October 16th - October 23rd
 
 ### Sprint Overview
 - **Sprint Goal**: Beginning project, assigning first tasks.
