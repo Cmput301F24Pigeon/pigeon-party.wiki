@@ -5,9 +5,6 @@
 - **Sprint Goal**: Beginning project, assigning first tasks.
 - **Duration**: October 16th to October 23rd
 
-### Participants
-- List of attendees (team members present during the sprint meeting).
-
 ### Agenda
   - Finalize main UI
   - Create Firebase and integrate
