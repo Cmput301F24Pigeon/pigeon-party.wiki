@@ -7,8 +7,7 @@
 
 ### Agenda
 - Continue User stories
-- Integrate project part 2 feedback into project part 3 (user story requirements)
-- Update mocks, crc cards
+- Integrate project part 2 feedback into project part 3: add user story requirements, update crc cards for handling lottery, update UI mocks
 
 ### Action Items
 - **Issues:** #14, #33 **Tasks:** Integrated qr generation and scanning - Assigned to Jax - October 30th
@@ -16,6 +15,6 @@
 - **Issues:** #29 **Tasks:** Initial log-in, update UI - Assigned to Emma - October 30th
 - **Issues:** #3, #13, #33 - Assigned to Chris - October 30th
 - **Issues:** #28, #27, #35 - Assigned to Jordan - October 30th
-- **Issues:** #34 -Assigned to Priyansha - Octoberer 30th
+- **Issues:** #34 -Assigned to Priyansha - October 30th
 
 ### Notes
