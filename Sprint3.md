@@ -10,12 +10,13 @@
 - Continue to update mocks, crc cards
 - Add unit tests, javadocs
 - Update UI to be more appealing
+- Create UML by November 8th
 
 ### Action Items
 - **Add Unit Tests**, complete JavaDocs
-- **Issues:** #41 #42 #43, **Tasks:** completing notifications and testing  - Assigned to Jax - November 6th
+- **Issues:** #41 #42 #43, **Tasks:** completing notifications and testing, uml  - Assigned to Jax - November 6th
 - **Issues:** **Tasks:** creating tests  - Assigned to Parteek - November 6th
-- **Issues:** # **Tasks:** creating tests, fixing bugs  - Assigned to Emma - November 6th
+- **Issues:** # **Tasks:** creating tests, fixing bugs, uml  - Assigned to Emma - November 6th
 - **Issues:**  #- Assigned to Chris - November 6th
 - **Issues:**  - Assigned to Jordan - November 6th
 
