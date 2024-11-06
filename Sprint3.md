@@ -8,7 +8,7 @@
 ### Agenda
 - Continue User stories
 - Continue to update mocks, crc cards
-- Add unit tests
+- Add unit tests, javadocs
 - Update UI to be more appealing
 
 ### Action Items
