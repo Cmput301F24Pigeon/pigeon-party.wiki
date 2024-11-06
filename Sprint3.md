@@ -13,11 +13,10 @@
 
 ### Action Items
 - **Add Unit Tests**, complete JavaDocs
-- **Issues:** #41 #42 #43   - Assigned to Jax - November 6th
-- **Issues:**   - Assigned to Parteek - November 6th
-- **Issues:** # **Tasks:**  - Assigned to Emma - November 6th
-- **Issues:**  - Assigned to Chris - November 6th
+- **Issues:** #41 #42 #43, **Tasks:** completing notifications and testing  - Assigned to Jax - November 6th
+- **Issues:** **Tasks:** creating tests  - Assigned to Parteek - November 6th
+- **Issues:** # **Tasks:** creating tests, fixing bugs  - Assigned to Emma - November 6th
+- **Issues:**  #- Assigned to Chris - November 6th
 - **Issues:**  - Assigned to Jordan - November 6th
-- **Issues:**  -Assigned to Priyansha - November 6th
 
 ### Notes
