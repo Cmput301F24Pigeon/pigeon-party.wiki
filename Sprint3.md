@@ -25,4 +25,5 @@
 - finished qr scanning (need to error check scanning) and generation
 - integrated listview
 - completed initial log in if user doesn't exist
+- notifications almost complete
 - not completed unjoin waiting list (#13), to be completed by November 1st
