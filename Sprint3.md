@@ -20,4 +20,9 @@
 - **Issues:**  #- Assigned to Chris - November 6th
 - **Issues:**  - Assigned to Jordan - November 6th
 
-### Notes
+### Previous Sprint:
+- added requirements to user stories, updated crc cards
+- finished qr scanning (need to error check scanning) and generation
+- integrated listview
+- completed initial log in if user doesn't exist
+- not completed unjoin waiting list (#13), to be completed by November 1st
