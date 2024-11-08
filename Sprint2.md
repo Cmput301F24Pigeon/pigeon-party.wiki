@@ -15,6 +15,6 @@
 - **Issues:** #29 **Tasks:** Initial log-in, update UI - Assigned to Emma - October 30th
 - **Issues:** #3, #13, #33 - Assigned to Chris - October 30th
 - **Issues:** #28, #27, #35 - Assigned to Jordan - October 30th
-- **Issues:** #34 -Assigned to Priyansha - October 30th
 
-### Notes
+### Previous Sprint:
+
