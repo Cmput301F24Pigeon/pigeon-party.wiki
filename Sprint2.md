@@ -17,4 +17,10 @@
 - **Issues:** #28, #27, #35 - Assigned to Jordan - October 30th
 
 ### Previous Sprint:
-
+- completed firebase integration
+- completed editing entrant profile 
+- completed opting out of notifications
+- bugs with getting current user from firebase when app opens
+- join waiting list completed
+- unjoin waiting list completed
+- some bugs with notifications (can only send to my own emulator)
