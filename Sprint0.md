@@ -10,12 +10,4 @@
 - Finalize product backlog w/ user stories - Jordan, Jax, Parteek, Chris
 
 
-
-### Notes
-
-### Sprint Conclusion
-UI mockups completed
-CRC cards completed
-Product backlog completed
-
 ---
