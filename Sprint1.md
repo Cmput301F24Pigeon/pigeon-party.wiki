@@ -17,7 +17,7 @@
 - **Issues:** #13, #3 - Assigned to Chris - October 23rd
 - **Issues:** #28, #27 - Assigned to Jordan - October 23rd
 
-### Notes
-
+### Previous Sprint:
+Completed all things necessary for project part 2 (mocks, crc cards, backlog)
 
 ---
