@@ -1,9 +1,9 @@
 
-## Week of November 6th - November 13th
+## Week of November 13th - November 20th
 
 ### Sprint Overview
 - **Sprint Goal**: Go over lab 3 submission, demo app
-- **Duration**: November 6th to November 13th
+- **Duration**: November 13th to November 20th
 
 ### Agenda
 - Complete notifications
@@ -11,6 +11,7 @@
 - Complete accepting invitation
 
 ### Action Items
+- add waitlist cap maximum, 
 - **Complete Unit Testing, user stories from incomplete from part 3**
 - **Issues:** #44, #22, #23, **Tasks:**  - Assigned to Jax - November 6th
 - **Issues:** **Tasks:** creating tests  - Assigned to Parteek - November 6th
