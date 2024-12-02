@@ -24,4 +24,4 @@
 
 ### Previous Sprint:
 -completed user stories from previous sprint
--Came back from reading break finished what we couldn't finish for part 3 like lottery system
+-Came back from reading break finished what we couldn't finish for part 3 like lottery system, accepting/declining invitation, removing from waitlist
