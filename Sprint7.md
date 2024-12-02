@@ -35,4 +35,4 @@
 - pr lacking description, lacking reviewer in GitHub
 - issues #10 #12 #5 #9 #7 Parteek to completed these
 - US 01.03.01, US 01.03.02 and logic for US 01.03.03 completed by Emma
-- logic for US 02.06.03 and refactoring for OrganizerFragment and EventDetailsFragment to follow the Organizer Story Board to be completed by Chris
+- logic for US 02.06.03 and refactoring for OrganizerFragment and EventDetailsFragment to follow the Organizer Story Board completed by Chris
