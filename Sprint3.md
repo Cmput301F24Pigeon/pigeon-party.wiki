@@ -18,7 +18,7 @@
 - **Issues:** **Tasks:** creating tests  - Assigned to Parteek - November 6th
 - **Issues:** # **Tasks:** creating tests, fixing bugs, uml  - Assigned to Emma - November 6th
 - **Issues:**  #- Assigned to Chris - November 6th
-- **Issues:**  - Assigned to Jordan - November 6th
+- **Issues:** #47, #31, #32, **Tasks:** firebase testing - Assigned to Jordan - November 6th
 
 ### Previous Sprint:
 - added requirements to user stories, updated crc cards
