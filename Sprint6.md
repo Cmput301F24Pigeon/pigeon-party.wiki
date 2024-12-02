@@ -18,8 +18,8 @@
 - update UML: ViewEntrantProfileFragment should be associated with a
 User
 - pr lacking description, lacking reviewer in GitHub
-- issues #10 #12 #5 #9 #7 completed by Parteek
-- issues #7 #11 issued to Parteek
+- issues #10 #12 #5 #9 #7 Parteek to complete these
+
 
 ### Previous Sprint:
 -completed user stories from previous sprint
