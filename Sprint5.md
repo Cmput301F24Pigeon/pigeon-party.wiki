@@ -3,7 +3,7 @@
 
 ### Sprint Overview
 - **Sprint Goal**: Go over lab 3 submission, demo app
-- **Duration**: November 13th to November 20th
+- **Duration**: November 13th to November 20th (Reading Week)
 
 ### Agenda
 - Complete lottery
@@ -13,6 +13,7 @@
 - add waitlist cap maximum, 
 - **Complete Unit Testing, user stories from incomplete from part 3**
 - **Issues #10 #5 - assignment to Parteek in regards to the admin roles
+- US 01.02.02 and 01.03.03 to be completed by Emma
 
 ### Previous Sprint:
 - completed uml
