@@ -17,8 +17,8 @@
 
 
 ### Previous Sprint:
--Completed notifications
--Completed most of user stories for our half-way milestone, did not complete event lottery, did not complete accepting/declining an invitation
--Started the UML and completed majority of it: went over with TA, overall good
+- Completed notifications
+- Completed most of user stories for our half-way milestone, did not complete event lottery, did not complete accepting/declining an invitation
+- Started the UML and completed majority of it: went over with our TA, overall good feedback
 
 
