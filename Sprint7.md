@@ -31,8 +31,5 @@
 
 
 ### Previous Sprint:
--completed user stories from previous sprint
--Came back from reading break finished what we couldn't finish for part 3 like lottery system
-User
 - pr lacking description, lacking reviewer in GitHub
 - issues #10 #12 #5 #9 #7 Parteek to completed these
