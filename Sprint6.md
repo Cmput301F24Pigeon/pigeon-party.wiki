@@ -15,10 +15,10 @@
 - format code
 - complete all java docs for classes (some missing)
 - more tests to demonstrate user stories and core model classes
-- update UML: ViewEntrantProfileFragment should be associated with a
-User
+- update UML: ViewEntrantProfileFragment should be associated with a user
 - pr lacking description, lacking reviewer in GitHub
 - issues #10 #12 #5 #9 #7 Parteek to complete these
+- US 01.03.01, US 01.03.02 and logic for US 01.03.03 to be completed by Emma
 
 
 ### Previous Sprint:
