@@ -29,6 +29,7 @@
 - issues #7 #11 to be completed by parteek
 - Tests for model classes, US 01.03.02 and US 01.03.03 and update for UML classes to be completed by Emma
 - Implementation for US 02.06.03 and new test cases for EventDetailsFragment to be completed by Chris
+- Issues #30, #36, #40 assigned to Jordan. Went back and also did bug fixing for #35 (lottery draw)
 
 
 ### Previous Sprint:
