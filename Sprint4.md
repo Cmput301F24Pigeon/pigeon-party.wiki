@@ -13,11 +13,12 @@
 -Submit Part 3
 -Assign new User stories for our final milestone
 -Plan out how we will complete our user stories
--Make the app look cleaner and nicer
+-Make the app the ui more user friendly
+
 
 ### Previous Sprint:
 -Completed notifications
--Completed most of user stories for our half-way milestone
--Started the UML and completed most of it
+-Completed most of user stories for our half-way milestone, did not complete event lottery, did not complete accepting/declining an invitation
+-Started the UML and completed majority of it: went over with TA, overall good
 
 
