@@ -18,9 +18,9 @@
 - update UML: ViewEntrantProfileFragment should be associated with a
 User
 - pr lacking description, lacking reviewer in GitHub
+- issues #10 #12 #5 #9 #7 completed by Parteek
+- issues #7 #11 issued to Parteek
 
 ### Previous Sprint:
-- did not complete testing for all user stories
-- do not need to complete 
-- some user stories incomplete (accepting/declining invitation, event lottery)
-- issues with creating tests with firebase: no longer a requirement
+-completed user stories from previous sprint
+-Came back from reading break finished what we couldn't finish for part 3 like lottery system
