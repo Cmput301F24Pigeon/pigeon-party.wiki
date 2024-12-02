@@ -10,10 +10,10 @@
 - Start new milestone
 
 ### Action Items
--Submit Part 3
--Assign new User stories for our final milestone
--Plan out how we will complete our user stories
--Make the app the ui more user friendly
+- Submit Part 3
+- Assign new User stories for our final milestone
+- Plan out how we will complete our user stories
+- Make the app the UI more user friendly
 
 
 ### Previous Sprint:
