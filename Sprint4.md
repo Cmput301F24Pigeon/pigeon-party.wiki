@@ -14,7 +14,7 @@
 - Assign new User stories for our final milestone
 - Plan out how we will complete our user stories
 - Make the app the UI more user friendly
-- **Tasks:** fixing bugs regarding list display and firebase implementation - Jordan, assigned November 13th
+- **Tasks:** fixing bugs regarding list display and firebase implementation - Assigned to Jordan, November 13th
 
 
 ### Previous Sprint:
