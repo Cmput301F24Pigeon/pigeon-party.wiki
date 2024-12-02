@@ -7,3 +7,5 @@
 - [Week 3](./Sprint3) October 30th 2024
 - [Week 4](./Sprint4) November 6th 2024
 - [Week 5](./Sprint5) November 13th 2024
+- [Week 6](./Sprint5) November 20th 2024
+- [Week 7](./Sprint5) November 27th 2024
